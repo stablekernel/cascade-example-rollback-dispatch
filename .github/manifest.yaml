@@ -127,7 +127,7 @@ ci:
                   committed_by: joshua-temple
         staging:
             sha: 9962a31c3bf00d149209139aaa4836921aab592c
-            version: v0.92.0-rc.0
+            version: v1.1.4-rc.6
             committed_at: "2026-12-07T07:14:32Z"
             committed_by: joshua-temple
             deploys:
